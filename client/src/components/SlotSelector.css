@@ -1,0 +1,49 @@
+/* Calendar available date highlight */
+.react-calendar__tile.available-date {
+  background-color: #e0f2fe;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #0369a1;
+}
+
+/* Calendar tile hover */
+.react-calendar__tile:hover {
+  background-color: #bae6fd;
+  cursor: pointer;
+}
+
+/* Selected slot button */
+.slot-selected {
+  border: 2px solid #2563eb;
+  background-color: #eff6ff;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+/* Unselected slot button */
+.slot-button {
+  border: 1px solid #10b981;
+  color: #065f46;
+  background-color: #f0fdf4;
+  transition: all 0.2s ease-in-out;
+}
+
+.slot-button:hover {
+  background-color: #d1fae5;
+  border-color: #059669;
+}
+
+/* Confirm button */
+.schedule-button {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 9999px;
+  font-weight: 500;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.schedule-button:hover {
+  background-color: #1d4ed8;
+}
